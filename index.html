@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>강명묵 Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="images/logo1.png" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 상단 헤더 -->
+  <header class="site-header">
+    <div class="logo-area">
+      <img src="images/logo1.png" alt="로고" class="logo" />
+      <span class="site-title">myoungmuk Portfolio</span>
+    </div>
+    <nav class="site-nav">
+      <a href="#home">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero 영역 -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="hero-subtitle">Web Programming · Mashup Projects</p>
+        <h1 class="hero-title">Personal Portfolio Website</h1>
+        <p class="hero-text">
+          이번 학기에 구현한 공공데이터 기반 웹 매시업 과제를 정리한 포트폴리오입니다.
+          서울시·공공데이터 포털 API와 Kakao Map API를 활용하여
+          대기질, 문화행사, 공공도서관 정보를 시각적으로 표현했습니다.
+        </p>
+        <a href="#projects" class="btn-primary">프로젝트 보러가기</a>
+      </div>
+      <img src="images/fg_txt.png" alt="" class="hero-fg" />
+    </section>
+
+    <!-- Projects 섹션 -->
+    <section id="projects" class="section">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-desc">
+        공공데이터 포털과 서울열린데이터광장, Kakao 지도 API를 사용해 구현한
+        세 가지 웹 애플리케이션입니다. 프로젝트 이미지를 클릭하거나
+        아래 버튼을 누르면 각 서비스로 이동합니다.
+      </p>
+
+      <div class="project-grid">
+        <!-- 1. Air Pollution Inquiry Mashup -->
+        <article class="project-card">
+          <img
+            src="images/bg_img.png"
+            alt="Air Pollution Mashup"
+            class="project-image"
+          />
+          <div class="project-body">
+            <h3 class="project-title">Air Pollution Inquiry Mashup</h3>
+            <p class="project-text">
+              전국 시·도별 실시간 대기질 정보를 조회하고,
+              선택한 지역의 미세먼지/초미세먼지 농도를 한 화면에서
+              비교할 수 있는 웹 서비스입니다. 공공데이터 포털의
+              대기질 OpenAPI와 차트/테이블을 함께 사용했습니다.
+            </p>
+            <a
+              href="https://air-pollution5.netlify.app"
+              target="_blank"
+              class="project-link"
+            >
+              View Project
+            </a>
+          </div>
+        </article>
+
+        <!-- 2. 서울시 문화행사 알리미 -->
+        <article class="project-card">
+          <img
+            src="images/library.jpg"
+            alt="서울시 문화행사 알리미"
+            class="project-image"
+          />
+          <div class="project-body">
+            <h3 class="project-title">서울시 문화행사 알리미</h3>
+            <p class="project-text">
+              서울열린데이터광장의 문화행사 API를 이용하여
+              공연·전시·축제 등의 정보를 불러오고,
+              분야 및 기간 필터를 통해 원하는 행사만
+              카드 형태로 확인할 수 있는 서비스입니다.
+            </p>
+            <a
+              href="https://seoul-event-notifier.netlify.app"
+              target="_blank"
+              class="project-link"
+            >
+              View Project
+            </a>
+          </div>
+        </article>
+
+        <!-- 3. 서울시 공공도서관 검색 Mashup -->
+        <article class="project-card">
+          <img
+            src="images/library.jpg"
+            alt="서울시 공공도서관 검색 Mashup"
+            class="project-image"
+          />
+          <div class="project-body">
+            <h3 class="project-title">서울시 공공도서관 검색 Mashup</h3>
+            <p class="project-text">
+              선택한 자치구 내 공공도서관 위치를 Kakao 지도 위에
+              마커로 표시하고, 도서관명·주소·전화번호를 정보창으로
+              제공하는 매시업 서비스입니다. 지도 기반 UI로
+              사용자가 주변 도서관을 쉽게 찾을 수 있도록 구현했습니다.
+            </p>
+            <a
+              href="https://seoul-library-search-mashup.netlify.app"
+              target="_blank"
+              class="project-link"
+            >
+              View Project
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About 섹션 -->
+    <section id="about" class="section">
+      <h2 class="section-title">About</h2>
+      <p class="section-desc">
+        컴퓨터공학과 2학년 강명묵입니다. 웹 프로그래밍 수업을 통해
+        HTML/CSS/JavaScript의 기본 문법과 Bootstrap, OpenAPI, Kakao Map API
+        사용 방법을 학습했습니다. 이번 포트폴리오는 그동안 수행한
+        매시업 과제를 정리하고, 각 프로젝트의 목적과 특징을 한눈에
+        볼 수 있도록 구성한 것입니다.
+      </p>
+    </section>
+
+    <!-- Contact 섹션 -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-desc">
+        프로젝트나 코드에 대해 궁금한 점이 있다면 아래 메일로 연락해 주세요.<br />
+        <strong>Email:</strong> myoungmuk819@gmail.com
+      </p>
+    </section>
+  </main>
+
+  <button class="scroll-top" id="scrollTopBtn" aria-label="맨 위로">
+    <img src="images/up-arrow-icon.png" alt="위로" />
+  </button>
+
+  <footer class="site-footer">
+    &copy; 2024 강명묵. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
